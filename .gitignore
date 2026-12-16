@@ -1,0 +1,6 @@
+*.o
+*.obj
+*.exe
+*.lst
+.DS_Store
+/numeric_inspector
