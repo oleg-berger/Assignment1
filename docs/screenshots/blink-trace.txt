@@ -1,0 +1,31 @@
+NASM 2.16.03  /  Blink x86-64  /  numeric_inspector.asm
+
+Before store       RAX (hex)         RCX   RDX
+saved_byte         000000000000002A     0     0
+saved_word         0000000000001234     0     0
+saved_dword        0000000012345678     0     0
+saved_qword        1122334455667788     0     0
+saved_first        000000000000007D     0     0
+saved_second       000000000000007D     8     0
+sum_result         0000000000000085     8     0
+diff_result        0000000000000075     8     0
+product            00000000000003E8     8     0
+quotient           000000000000000F     8     5
+remainder          000000000000000F     8     5
+signed_result      FFFFFFFFFFFFFFE3     8     5
+
+After main         Decimal                Bytes (low address first)
+saved_byte                           42   2a 00 00 00 00 00 00 00
+saved_word                         4660   34 12 00 00 00 00 00 00
+saved_dword                   305419896   78 56 34 12 00 00 00 00
+saved_qword         1234605616436508552   88 77 66 55 44 33 22 11
+saved_first                         125   7d 00 00 00 00 00 00 00
+saved_second                          8   08 00 00 00 00 00 00 00
+sum_result                          133   85 00 00 00 00 00 00 00
+diff_result                         117   75 00 00 00 00 00 00 00
+product                            1000   e8 03 00 00 00 00 00 00
+quotient                             15   0f 00 00 00 00 00 00 00
+remainder                             5   05 00 00 00 00 00 00 00
+signed_result                       -29   e3 ff ff ff ff ff ff ff
+
+PASS   12 register checks and 12 memory checks
